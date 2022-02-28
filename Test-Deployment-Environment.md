@@ -9,7 +9,7 @@
 
 ## EC2 Instance (Ubuntu Server 18.04 LTS) Settings
 
-### 1. Nginx setting
+### 1. Nginx Setting
 
 #### Nginx란?
  - 엔진엑스(Nginx)는 동시접속 처리에 특화된 웹 서버이다.
@@ -86,10 +86,10 @@ server{
 </div>
 </details>
 
-### 2. Jenkins setting
+### 2. Jenkins Setting
 
 
-### 3. docker
+### 3. docker Setting
 
 
 
