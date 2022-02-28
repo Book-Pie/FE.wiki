@@ -95,6 +95,21 @@ server{
  - CI를 통해 코드의 품질을 높이기
  - CD를 통해 프론트,백엔드 진행 상황 공유 및 이중 체크를 실제 배포 전 버그를 미리 찾기
 
+#### 기본 설치
+
+```js
+apt-get update
+sudo apt install openjdk-11-jdk
+java -version
+sudo wget -q -O - https://pkg.jenkins.io/debian/jenkins.io.key | sudo apt-key add -
+echo deb http://pkg.jenkins.io/debian-stable binary/ | sudo tee /etc/apt/sources.list.d/jenkins.list'
+sudo apt-get install jenkins
+service jenkins start
+service jenkins status
+http://my-ec2-ip:8080 을 통해 jenkins 화면이 나온다면 성공
+```
+
+
 
 ### 3. Docker Setting
 
