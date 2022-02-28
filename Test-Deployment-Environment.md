@@ -197,7 +197,36 @@ pipeline {
 ### 3. Docker Setting
 
 #### Docker란?
- - 
+ -  컨테이너 기반의 오픈소스 가상화 플랫폼이다.
+
+#### Docker 사용한 이유?
+ - 동일한 리액트 배포환경을 구성하기 위해 사용했습니다.
+
+#### 기본 설치
+```js
+// 오래된 도커 버전은 삭제 후 새 버전으로 다운로드 하기위한 과정
+sudo apt-get remove docker docker-engine docker.io containerd runc
+sudo apt-get update
+sudo apt-get -y install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg \
+    lsb-release
+
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+
+sudo add-apt-repository \
+"deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+$(lsb_release -cs) \
+stable"
+
+sudo apt update
+sudo apt install docker-ce docker-ce-cli containerd.io
+docker -v
+service docker start
+service docker status
+```
 
 
 
