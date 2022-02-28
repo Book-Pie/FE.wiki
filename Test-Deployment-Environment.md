@@ -89,7 +89,7 @@ server{
 ### 2. Jenkins Setting
 
 
-### 3. docker Setting
+### 3. Docker Setting
 
 
 
