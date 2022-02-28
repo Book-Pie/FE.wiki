@@ -14,7 +14,7 @@
 #### Nginx란?
  - 엔진엑스(Nginx)는 동시접속 처리에 특화된 웹 서버이다.
 
-#### Nginx 사용 목적
+#### Nginx 사용한 이유?
  - 정적 파일을 처리하는 HTTP 서버역할
  - 클라이언트와 앱서버 사이를 중계하는 리버스 프록시 역할
  - EC2에 설치된 Jenkins와 테스트서버를 공격으로부터 보호 역할
@@ -87,6 +87,13 @@ server{
 </details>
 
 ### 2. Jenkins Setting
+
+#### Jenkins란?
+ - 지속적인 통합(Continuous integration,CI)과 지속적 배포(Continuous delivery, CD) 환경을 구축하기 위한 도구이다. 빌드, 테스트, 배포 프로세스를 자동화 하여 품질과 개발 생산성을 높이 수 있다.
+
+#### Jenkins 역할
+ - CI를 통해 코드의 품질을 높이기
+ - CD를 통해 프론트,백엔드 진행 상황 공유 및 이중 체크를 실제 배포 전 버그를 미리 찾기
 
 
 ### 3. Docker Setting
