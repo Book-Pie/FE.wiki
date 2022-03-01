@@ -12,7 +12,7 @@
 ### 1. Nginx Setting
 
 #### Nginx란?
- - 엔진엑스(Nginx)는 동시접속 처리에 특화된 웹 서버이다.
+ - 엔진엑스(Nginx)는 동시접속 처리에 특화된 웹 서버입니다.
 
 #### Nginx 사용한 이유?
  - 정적 파일을 처리하는 HTTP 서버역할
@@ -25,7 +25,7 @@
 sudo apt update
 sudo apt install nginx
 service nginx status
-http://my-ec2-ip 을 통해 nginx 기본 화면 나온다면 성공
+http://my-ec2-ip 을 통해 nginx 기본 화면 나온다면 성공입니다.
 ```
 #### Nginx 설정
 ```js
@@ -89,7 +89,7 @@ server{
 ### 2. Jenkins Setting
 
 #### Jenkins란?
- - 지속적인 통합(Continuous integration,CI)과 지속적 배포(Continuous delivery, CD) 환경을 구축하기 위한 도구이다. 빌드, 테스트, 배포 프로세스를 자동화 하여 품질과 개발 생산성을 높이 수 있다.
+ - 지속적인 통합(Continuous integration,CI)과 지속적 배포(Continuous delivery, CD) 환경을 구축하기 위한 도구입니다. 빌드, 테스트, 배포 프로세스를 자동화 하여 품질과 개발 생산성을 높이 수 있습니다.
 
 #### Jenkins 역할
  - CI를 통해 코드의 품질을 높이기
@@ -106,7 +106,7 @@ echo deb http://pkg.jenkins.io/debian-stable binary/ | sudo tee /etc/apt/sources
 sudo apt-get install jenkins
 service jenkins start
 service jenkins status
-http://my-ec2-ip:8080 을 통해 jenkins 화면이 나온다면 성공
+http://my-ec2-ip:8080 을 통해 jenkins 화면이 나온다면 성공입니다.
 ```
 <details>
 <summary>Jenkins 설정보기</summary>
@@ -195,7 +195,7 @@ pipeline {
 ### 3. Docker Setting
 
 #### Docker란?
- -  컨테이너 기반의 오픈소스 가상화 플랫폼이다.
+ -  컨테이너 기반의 오픈소스 가상화 플랫폼입니다.
 
 #### Docker 사용한 이유?
  - 동일한 리액트 배포환경을 구성하기 위해 사용했습니다.
