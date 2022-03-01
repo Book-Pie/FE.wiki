@@ -1,4 +1,4 @@
-<img src=https://user-images.githubusercontent.com/26589722/154127777-bfb20c91-6ba8-4b3b-8f6a-e2b075678868.png />
+<img src=https://user-images.githubusercontent.com/26589722/156223280-7b935a7f-5734-4872-b120-c1af9143502d.png />
 
 
 ## AWS EC2 💻
