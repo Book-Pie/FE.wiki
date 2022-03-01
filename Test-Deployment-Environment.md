@@ -270,7 +270,7 @@ CMD ["nginx", "-g", "daemon off;"]
     - 처음부터 끝까지 다시 세팅을 해야 해서 최종 선택지로 보류하였다.
 
 #### 해결 방법
-- 리눅스의 하드디스크를 가상메모리로 전환해주는 [스왑](aws.amazon.com/ko/premiumsupport/knowledge-center/ec2-memory-swap-file) 기술 사용
+- 리눅스의 하드디스크를 가상메모리로 전환해주는 [스왑](https://okky.kr/article/884329) 기술 사용
 - 스왑 기술을 이용하여 1G였던 메모리를 3G까지 늘렸습니다. 
 ```js
               total        used        free      shared  buff/cache   available
